@@ -18,3 +18,16 @@ git apply --check lastPatch.patch
 patch到当前目录下的git仓库。
 
 git apply lastPatch.patch
+
+## 切换git仓库
+
+直接切换
+
+git remote set-url origin newGitUrl
+
+删除后再重置
+
+git remote rm origin
+git remote add origin newGitURL
+
+

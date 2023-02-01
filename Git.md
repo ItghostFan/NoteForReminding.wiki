@@ -28,9 +28,12 @@ git remote set-url origin newGitUrl
 删除后再重置
 
 git remote rm origin
+
 git remote add origin newGitURL
 
 ## 检出特定commit创建分支
 
 git checkout -b newBranchName commitId
+
+git push origin
 

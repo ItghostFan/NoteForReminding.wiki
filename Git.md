@@ -30,4 +30,7 @@ git remote set-url origin newGitUrl
 git remote rm origin
 git remote add origin newGitURL
 
+## 检出特定commit创建分支
+
+git checkout -b newBranchName commitId
 

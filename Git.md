@@ -35,5 +35,7 @@ git remote add origin newGitURL
 
 git checkout -b newBranchName commitId
 
-git push origin newBranchName
+git commit -a
+
+git push --set-upstream origin newBranchName
 

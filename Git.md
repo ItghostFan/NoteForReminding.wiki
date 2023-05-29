@@ -1,23 +1,37 @@
 ## 只打印日志comment
 git log --pretty=format:"%s" commitIdBegin commitIdEnd
 
+## diff使用
+
+打diff。
+
+git diff commitId commitId > diffFilePath
+
+检查diffFilePath是否会有冲突等。
+
+git apply --check diffFilePath
+
+diff到当前目录下的git仓库。
+
+git apply diffFilePath
+
 ## patch使用
 
 打patch。
 
 git format-patch -commitCount commitId
 
-检查lastPatch.patch是否文件正常。
+检查patchFilePath是否文件正常。
 
-git apply --stat lastPatch.patch
+git apply --stat patchFilePath
 
-检查lastPatch.patch是否会有冲突等。
+检查patchFilePath是否会有冲突等。
 
-git apply --check lastPatch.patch
+git apply --check patchFilePath
 
 patch到当前目录下的git仓库。
 
-git apply lastPatch.patch
+git apply patchFilePath
 
 ## 切换git仓库
 
